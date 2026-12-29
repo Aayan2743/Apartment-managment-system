@@ -339,7 +339,7 @@ export default function NearbyServices() {
           </div>
 
           <Link
-            href="/services/register"
+            href="/service-provider/register"
             className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#C5A46D] px-6 py-3.5 text-sm font-bold text-[#252C28] transition hover:bg-[#D8BD8B]"
           >
             Register Your Business

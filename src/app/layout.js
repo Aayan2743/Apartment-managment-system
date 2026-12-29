@@ -1,15 +1,19 @@
 import "./globals.css";
+import WhatsAppButton from "@/components/WhatsAppButton";
 
 export const metadata = {
-  title: "ApartmentHub | Smart Apartment Management",
+  title: "ApartmentHub - Smart Apartment Management",
   description:
-    "Discover apartments, manage residential communities and find nearby services with ApartmentHub.",
+    "Manage apartments, residents, maintenance, payments and local services with ApartmentHub.",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        {children}
+        <WhatsAppButton />
+      </body>
     </html>
   );
 }
